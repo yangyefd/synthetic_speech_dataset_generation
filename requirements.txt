@@ -1,0 +1,12 @@
+requests>=2.28.2,<3
+tqdm>=4.47.0,<5
+torch>=1.12.1
+numpy>=1.23.3
+torchaudio>=0.12.1
+librosa>=0.9.2
+TTS>=0.22.0
+scipy>=1.9.0
+pydub>=0.25.1
+# 以下是 Coqui TTS 的可选依赖项，用于增强功能
+gruut>=0.3.0
+nanoGPT>=0.1.0
